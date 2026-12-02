@@ -9,38 +9,26 @@ execute:
   freeze: auto
 
 website:
-  favicon: content/images/logo_lwg-circle.png
-  title: "LegacyWorks Group Template Series Website"
-  repo-url: https://github.com/LegacyWorksGroup
+  favicon: content/images/lter.png
+  title: "LTER Quarto Website Template"
+  repo-url: https://github.com/lter/quarto-website-template
   repo-actions: [issue]
   navbar:
     background: primary
     right: 
-      - text: "Series Catalog"
-        href: https://legacyworksgroup.github.io/learning-catalog/
-      - text: "{{< fa house >}}"
-        href: https://legacyworksgroup.com/
       - icon: github
-        href: https://github.com/LegacyWorksGroup
+        href: https://github.com/lter/quarto-website-template
   sidebar:
     collapse-level: 2
     style: docked
     contents:
       - href: index.qmd
-      - section: "Series Contents"
+      - section: "Pages"
         contents: 
-          - text: "Session 1"
-            href: content/session-01.qmd
-          - text: "Session 2"
-            href: content/session-02.qmd
-          - text: "Session 3"
-            href: content/session-03.qmd
-      - text: "Series Recordings"
-        href: recordings.qmd
-      - text: "Resources"
-        href: resources.qmd
+          - text: "Page 1"
+            href: content/page-01.qmd
   page-footer: 
-    center: "&copy; 2026, LegacyWorks Group (Loop: [{{< fa arrows-spin >}}](https://sites.google.com/legacyworksgroup.com/legacy-loop/legacyloop))"
+    center: "&copy; 2026 LTER"
     background: secondary
 
 format:
@@ -49,6 +37,6 @@ format:
     link-external-newwindow: true
     link-external-icon: false
     theme:
-      light: _extensions/legacyworksgroup/lwg_theme/lwg-light.scss
-      dark: _extensions/legacyworksgroup/lwg_theme/lwg-dark.scss
+      light: _extensions/lter/lter_scss-theme/theme_lter-edu-light.scss
+      dark: _extensions/lter/lter_scss-theme/theme_lter-edu-dark.scss
     mainfont: Open Sans
