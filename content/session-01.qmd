@@ -1,0 +1,42 @@
+---
+title: "Session 1 Title"
+---
+
+<meta name="robots" content="noindex, nofollow">
+
+<span style="color:red">2-4 sentence session description text.</span>
+
+:::{.callout-note icon="false" collapse="false"}
+## {{< fa people-group >}} Core Competencies Strengthened
+
+_Icon legend: [Values = {{< fa heart >}}]{.cc-value} | [Skills = {{< fa wand-magic-sparkles >}}]{.cc-skill} | [Stewardship = {{< fa hand-holding-heart >}}]{.cc-steward} | [Results = {{< fa square-poll-vertical >}}]{.cc-result}_
+
+- [{{< fa heart >}} A]{.cc-value}
+- [{{< fa wand-magic-sparkles >}} B]{.cc-skill}
+- [{{< fa hand-holding-heart >}} C]{.cc-steward}
+- [{{< fa square-poll-vertical >}} D]{.cc-result}
+
+:::
+
+:::{.callout-tip icon="false" collapse="false"}
+## {{< fa brain >}} Learning Objectives
+
+After completing this module you will be able to: 
+
+- X
+- Y
+- Z
+
+:::
+
+{{< include -subtopic-01.qmd >}}
+
+## Additional Resources
+
+### Papers, Blog Posts, and Books
+
+- x
+
+### Workshops
+
+- x

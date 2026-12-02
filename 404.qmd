@@ -1,0 +1,9 @@
+---
+title: "{{< fa file-circle-question >}} 404: Page Not Found"
+---
+
+<meta name="robots" content="noindex, nofollow">
+
+The page you are looking for wasn't found. **You may want to try using the links in the navbar (above) or sidebar (to the left) to find the desired content.** 
+
+If you feel that you've reached this page because of an error, please email your instructor or another appropriate LWG team-member!

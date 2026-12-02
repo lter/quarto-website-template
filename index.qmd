@@ -1,0 +1,53 @@
+---
+title: "Series Overview"
+---
+
+<meta name="robots" content="noindex, nofollow">
+
+<img src="content/images/logo_lwg-long.png" alt="Logo for LegacyWorks Group" width="30%" align="right"/>
+
+The LegacyWorks Group Community of Practice is a space for developing the core competencies needed to show up in service of collaborative, community-driven change initiatives. <span style="color:red">2-3 sentence description specific to this series.</span>
+
+
+<br>
+
+
+:::{.callout-tip icon="false" collapse="false"}
+## {{< fa brain >}} Learning Objectives
+
+Through a blend of theory and hands-on practice, participants will learn to:
+
+- **Short Phrase:** 1-2 sentence description
+
+:::
+
+## Series Structure
+
+:::{.panel-tabset}
+### 202x-2x Structure
+
+
+:::
+
+## Series Schedule
+
+:::{.panel-tabset}
+### 202x-2x Schedule
+
+| **Date** | **Series** | **Primary Instructor** |
+|:-----:|:-----------------|:---------|
+| Month \#\#, 202x | Series Name | <span style="color:#4AB2CB">{{< fa people-group >}} Instructor </span> |
+
+:::
+
+## Series Policies
+
+### Attendance
+
+We hope you will prioritize attendance of all classes in this series, but if you need to miss, please email the series instructor as early as possible. This will help us to share resources and plan for a smaller in-class community while you are out. Our hope is that you want to be present,  but we totally understand that you have many demands on your time and sometimes life happens!
+
+Please keep in mind that your presence in and contributions to class are important both to your understanding of the material and the creation and maintenance of our community of practice.
+
+### Usability, Accessibility, and Design
+
+We are committed to creating a community of practice that is inclusive in its design. If you encounter barriers, please let the instructors know immediately so that we can determine if there is a design adjustment that can be made or if an accommodation might be needed to overcome the limitations of the design. We are always happy to consider creative solutions as long as they do not compromise the intent of the learning activity. We welcome feedback that will assist us in improving the usability and experience for all participants.

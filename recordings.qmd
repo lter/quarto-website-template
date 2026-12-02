@@ -1,0 +1,40 @@
+---
+title: "Series Recordings"
+---
+
+<meta name="robots" content="noindex, nofollow">
+
+Past offerings of this series have been recorded and are embedded below. Use the headings below to find the part of the series for which you want to view the recording then choose the relevant tab for which iteration of the recording (if more than one is available) is of interest.
+
+## Session 1
+
+:::{.panel-tabset}
+### 202x-2x CoP
+
+<!---
+Use the embed code from Vimeo and copy/paste it here!
+--->
+
+:::
+
+## Session 2
+
+:::{.panel-tabset}
+### 202x-2x CoP
+
+<!---
+Use the embed code from Vimeo and copy/paste it here!
+--->
+
+:::
+
+## Session 3
+
+:::{.panel-tabset}
+### 202x-2x CoP
+
+<!---
+Use the embed code from Vimeo and copy/paste it here!
+--->
+
+:::
