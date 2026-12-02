@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Home",
     "section": "",
-    "text": "This is your website home!",
+    "text": "This is your website home! For more information on creating/maintaining a Quarto website, check out our relevant workshop: https://lter.github.io/workshop-quarto/",
     "crumbs": [
       "Home"
     ]
