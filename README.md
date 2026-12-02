@@ -1,3 +1,3 @@
-# LegacyWorks Series: Template Website
+# LTER Template Quarto Website
 
-Hosts the template for a LWG-style Quarto website deployed through GitHub Pages.
+Hosts the template for an LTER-style Quarto website deployed through GitHub Pages.
