@@ -1,1 +1,1 @@
-Sitemap: https://LegacyWorksGroup.github.io/series-template/sitemap.xml
+Sitemap: https://lter.github.io/quarto-website-template/sitemap.xml
